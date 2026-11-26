@@ -245,7 +245,7 @@ export default function Legal({ page }) {
           </a>
           <span>© {YEAR} {site.name}</span>
           <span className="opacity-80">
-            Website von{' '}
+            Erstellt mit{' '}
             <a href="https://creationation.app" target="_blank" rel="noopener nofollow" className="transition-colors duration-300 hover:text-ink">
               Creationation
             </a>
