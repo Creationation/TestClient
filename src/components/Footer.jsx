@@ -58,6 +58,12 @@ export default function Footer() {
           <p className="text-xs text-mist/40">
             © {YEAR} Gelati am Dom{site.stockPhotos && ` · ${t.footer.photos}`}
           </p>
+          <p className="-mt-1.5 text-[11px] text-mist/55">
+            {t.footer.credit}{' '}
+            <a href="https://creationation.app" target="_blank" rel="noopener nofollow" className="transition-colors duration-300 hover:text-mist">
+              Creationation
+            </a>
+          </p>
         </div>
       </div>
       <div className="container-x">

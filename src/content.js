@@ -311,6 +311,7 @@ export const content = {
       imprint: 'Impressum',
       privacy: 'Datenschutz',
       top: 'Nach oben',
+      credit: 'Website von',
     },
   },
 
@@ -434,6 +435,7 @@ export const content = {
       imprint: 'Imprint',
       privacy: 'Privacy',
       top: 'Back to top',
+      credit: 'Website by',
     },
   },
 }

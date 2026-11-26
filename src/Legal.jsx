@@ -122,6 +122,28 @@ function Impressum() {
         Inhalte verlinkter Websites sind ausschließlich deren Betreiber verantwortlich. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar; bei Bekanntwerden entfernen wir solche
         Links umgehend.
       </P>
+
+      <H2>Webdesign & technische Umsetzung</H2>
+      <P>
+        Creationation – <A href="https://creationation.app">creationation.app</A>
+      </P>
+      <P>
+        Creationation hat diese Website ausschließlich im Auftrag von {legal.owner} technisch erstellt. Medieninhaber und für sämtliche Inhalte verantwortlich ist allein {legal.owner}. Dies gilt
+        insbesondere für Texte, Fotos, Videos, Preise, Angebote, Terminverfügbarkeiten sowie für die Erbringung der angebotenen Leistungen. Creationation ist nicht Vertragspartner der Nutzer:innen dieser
+        Website und übernimmt keine Haftung für die Inhalte, deren Richtigkeit oder für Rechte Dritter an den bereitgestellten Materialien.
+      </P>
+
+      <H2 lang="en">Web design & development</H2>
+      <div lang="en">
+        <P>
+          Creationation – <A href="https://creationation.app">creationation.app</A>
+        </P>
+        <P>
+          Creationation built this website on behalf of {legal.owner} and is responsible for its technical implementation only. {legal.owner} is the media owner and is solely responsible for all
+          content, including texts, photos, videos, prices, offers and appointment availability, and for the services offered. Creationation is not a contracting party of this website's users and
+          accepts no liability for the content, its accuracy, or third-party rights in the materials provided.
+        </P>
+      </div>
     </>
   )
 }
@@ -222,6 +244,12 @@ export default function Legal({ page }) {
             Datenschutz
           </a>
           <span>© {YEAR} {site.name}</span>
+          <span className="opacity-80">
+            Website von{' '}
+            <a href="https://creationation.app" target="_blank" rel="noopener nofollow" className="transition-colors duration-300 hover:text-ink">
+              Creationation
+            </a>
+          </span>
         </div>
       </footer>
     </div>
